@@ -1,0 +1,447 @@
+<svg class="ch" id="ch-evals" viewBox="0 0 1110 460" role="img" aria-labelledby="ch-evals-t ch-evals-d" xmlns="http://www.w3.org/2000/svg">
+<title id="ch-evals-t">AI scoring evals, one eval run</title>
+<desc id="ch-evals-d">A set of student responses is scored by three people, who then agree a score. The model scores the same set in three repeated runs. On the right, the model's agreement with people is plotted against how often two people agree with each other. Scores shown are sample values, not results.</desc>
+<style>
+#ch-evals text{fill:var(--ink);font:400 15px var(--serif)}
+#ch-evals .s{font:700 16px var(--slab)}
+#ch-evals .c{text-anchor:middle}
+#ch-evals .e{text-anchor:end}
+#ch-evals line,#ch-evals .box{fill:none;stroke:var(--ink);stroke-width:1}
+#ch-evals .hd{stroke-width:1.5}
+#ch-evals .o5{stroke-opacity:.5}
+#ch-evals .o6{stroke-opacity:.6}
+#ch-evals .o8{stroke-opacity:.8}
+#ch-evals .o35{stroke-opacity:.35}
+#ch-evals .bar{stroke-width:3}
+#ch-evals .dash{stroke-dasharray:4 5}
+#ch-evals .box{stroke-width:1.2}
+#ch-evals .w{stroke-width:1.5}
+#ch-evals .q{fill:none;stroke:var(--ink);stroke-width:1;stroke-opacity:.55}
+#ch-evals .q.on{stroke-opacity:1}
+#ch-evals .h.on{fill:var(--ink)}
+#ch-evals .a.on{fill:var(--c-blue)}
+#ch-evals .m.on{fill:var(--c-red)}
+#ch-evals .f{fill:var(--c-red)}
+#ch-evals .rd,#ch-evals .ld{fill:var(--c-red);stroke:var(--ink);stroke-width:1.5}
+#ch-evals .mk circle{fill:var(--ink)}
+#ch-evals .mk text{fill:var(--paper);font:700 13px var(--slab)}
+</style>
+<g class="st">
+<text x="20" y="26" class="s">Set</text>
+<line x1="20" y1="36" x2="90" y2="36" class="hd"/>
+<text x="110" y="26" class="s">Three people score it</text>
+<line x1="110" y1="36" x2="360" y2="36" class="hd"/>
+<text x="400" y="26" class="s">The model scores it</text>
+<line x1="400" y1="36" x2="650" y2="36" class="hd"/>
+<text x="700" y="26" class="s">Judged against people</text>
+<line x1="700" y1="36" x2="1100" y2="36" class="hd"/>
+<text x="135" y="68" class="c">A</text>
+<text x="195" y="68" class="c">B</text>
+<text x="255" y="68" class="c">C</text>
+<text x="325" y="68" class="c">Agreed</text>
+<text x="500" y="68" class="c">Run 1</text>
+<text x="560" y="68" class="c">Run 2</text>
+<text x="620" y="68" class="c">Run 3</text>
+<text x="110" y="424">Not yet, almost, got it</text>
+<line x1="420" y1="84" x2="420" y2="404" class="o5"/>
+<line x1="450" y1="84" x2="450" y2="404" class="o5"/>
+<text x="435" y="446" class="c">details removed, versions pinned</text>
+<text x="700" y="68">Exact agreement</text>
+<line x1="730" y1="132" x2="1080" y2="132" class="o6"/>
+<line x1="730" y1="128" x2="730" y2="136" class="o6"/>
+<text x="730" y="154" class="c">0%</text>
+<line x1="905" y1="128" x2="905" y2="136" class="o6"/>
+<text x="905" y="154" class="c">50%</text>
+<line x1="1080" y1="128" x2="1080" y2="136" class="o6"/>
+<text x="1080" y="154" class="c">100%</text>
+<line x1="1021.67" y1="100" x2="1021.67" y2="132" class="bar"/>
+<text x="1021.67" y="92" class="c">two people</text>
+<line x1="1021.67" y1="136" x2="1021.67" y2="262" class="o5 dash"/>
+<text x="700" y="316">Lean</text>
+<line x1="790" y1="340" x2="1050" y2="340" class="o6"/>
+<line x1="920" y1="334" x2="920" y2="346" class="o8"/>
+<text x="790" y="364">harsher</text>
+<text x="1050" y="364" class="e">easier</text>
+<text x="1100" y="446" class="e">Sample scores, not results</text>
+<g class="mk">
+<circle cx="372" cy="26" r="10.5"/>
+<text x="372" y="30.5" class="c">1</text>
+<circle cx="300" cy="441" r="10.5"/>
+<text x="300" y="445.5" class="c">2</text>
+<circle cx="662" cy="26" r="10.5"/>
+<text x="662" y="30.5" class="c">3</text>
+<circle cx="570" cy="441" r="10.5"/>
+<text x="570" y="445.5" class="c">4</text>
+</g></g>
+<g class="dyn">
+<g class="r">
+<rect x="24" y="86" width="34" height="20" class="box"/>
+<line x1="29" y1="92" x2="48.29" y2="92" class="w"/>
+<line x1="29" y1="99" x2="42.68" y2="99" class="w"/>
+<rect x="116" y="91" width="10" height="10" class="q"/>
+<rect x="129" y="91" width="10" height="10" class="q h on"/>
+<rect x="142" y="91" width="10" height="10" class="q"/>
+<rect x="176" y="91" width="10" height="10" class="q"/>
+<rect x="189" y="91" width="10" height="10" class="q h on"/>
+<rect x="202" y="91" width="10" height="10" class="q"/>
+<rect x="236" y="91" width="10" height="10" class="q"/>
+<rect x="249" y="91" width="10" height="10" class="q h on"/>
+<rect x="262" y="91" width="10" height="10" class="q"/>
+<rect x="306" y="91" width="10" height="10" class="q"/>
+<rect x="319" y="91" width="10" height="10" class="q a on"/>
+<rect x="332" y="91" width="10" height="10" class="q"/>
+<rect x="0" y="92.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="91" width="10" height="10" class="q m on"/>
+<rect x="494" y="91" width="10" height="10" class="q"/>
+<rect x="507" y="91" width="10" height="10" class="q"/>
+<rect x="0" y="92.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="91" width="10" height="10" class="q"/>
+<rect x="554" y="91" width="10" height="10" class="q m on"/>
+<rect x="567" y="91" width="10" height="10" class="q"/>
+<rect x="0" y="92.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="91" width="10" height="10" class="q"/>
+<rect x="614" y="91" width="10" height="10" class="q m on"/>
+<rect x="627" y="91" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="113" width="34" height="20" class="box"/>
+<line x1="29" y1="119" x2="45.75" y2="119" class="w"/>
+<line x1="29" y1="126" x2="41.63" y2="126" class="w"/>
+<rect x="116" y="118" width="10" height="10" class="q h on"/>
+<rect x="129" y="118" width="10" height="10" class="q"/>
+<rect x="142" y="118" width="10" height="10" class="q"/>
+<rect x="176" y="118" width="10" height="10" class="q"/>
+<rect x="189" y="118" width="10" height="10" class="q h on"/>
+<rect x="202" y="118" width="10" height="10" class="q"/>
+<rect x="236" y="118" width="10" height="10" class="q"/>
+<rect x="249" y="118" width="10" height="10" class="q h on"/>
+<rect x="262" y="118" width="10" height="10" class="q"/>
+<rect x="306" y="118" width="10" height="10" class="q"/>
+<rect x="319" y="118" width="10" height="10" class="q a on"/>
+<rect x="332" y="118" width="10" height="10" class="q"/>
+<rect x="0" y="119.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="118" width="10" height="10" class="q"/>
+<rect x="494" y="118" width="10" height="10" class="q m on"/>
+<rect x="507" y="118" width="10" height="10" class="q"/>
+<rect x="0" y="119.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="118" width="10" height="10" class="q"/>
+<rect x="554" y="118" width="10" height="10" class="q m on"/>
+<rect x="567" y="118" width="10" height="10" class="q"/>
+<rect x="0" y="119.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="118" width="10" height="10" class="q"/>
+<rect x="614" y="118" width="10" height="10" class="q m on"/>
+<rect x="627" y="118" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="140" width="34" height="20" class="box"/>
+<line x1="29" y1="146" x2="48.48" y2="146" class="w"/>
+<line x1="29" y1="153" x2="39.82" y2="153" class="w"/>
+<rect x="116" y="145" width="10" height="10" class="q"/>
+<rect x="129" y="145" width="10" height="10" class="q h on"/>
+<rect x="142" y="145" width="10" height="10" class="q"/>
+<rect x="176" y="145" width="10" height="10" class="q"/>
+<rect x="189" y="145" width="10" height="10" class="q h on"/>
+<rect x="202" y="145" width="10" height="10" class="q"/>
+<rect x="236" y="145" width="10" height="10" class="q"/>
+<rect x="249" y="145" width="10" height="10" class="q h on"/>
+<rect x="262" y="145" width="10" height="10" class="q"/>
+<rect x="306" y="145" width="10" height="10" class="q"/>
+<rect x="319" y="145" width="10" height="10" class="q a on"/>
+<rect x="332" y="145" width="10" height="10" class="q"/>
+<rect x="0" y="146.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="145" width="10" height="10" class="q"/>
+<rect x="494" y="145" width="10" height="10" class="q m on"/>
+<rect x="507" y="145" width="10" height="10" class="q"/>
+<rect x="0" y="146.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="145" width="10" height="10" class="q"/>
+<rect x="554" y="145" width="10" height="10" class="q"/>
+<rect x="567" y="145" width="10" height="10" class="q m on"/>
+<rect x="0" y="146.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="145" width="10" height="10" class="q m on"/>
+<rect x="614" y="145" width="10" height="10" class="q"/>
+<rect x="627" y="145" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="167" width="34" height="20" class="box"/>
+<line x1="29" y1="173" x2="51.15" y2="173" class="w"/>
+<line x1="29" y1="180" x2="38.26" y2="180" class="w"/>
+<rect x="116" y="172" width="10" height="10" class="q h on"/>
+<rect x="129" y="172" width="10" height="10" class="q"/>
+<rect x="142" y="172" width="10" height="10" class="q"/>
+<rect x="176" y="172" width="10" height="10" class="q h on"/>
+<rect x="189" y="172" width="10" height="10" class="q"/>
+<rect x="202" y="172" width="10" height="10" class="q"/>
+<rect x="236" y="172" width="10" height="10" class="q h on"/>
+<rect x="249" y="172" width="10" height="10" class="q"/>
+<rect x="262" y="172" width="10" height="10" class="q"/>
+<rect x="306" y="172" width="10" height="10" class="q a on"/>
+<rect x="319" y="172" width="10" height="10" class="q"/>
+<rect x="332" y="172" width="10" height="10" class="q"/>
+<rect x="0" y="173.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="172" width="10" height="10" class="q m on"/>
+<rect x="494" y="172" width="10" height="10" class="q"/>
+<rect x="507" y="172" width="10" height="10" class="q"/>
+<rect x="0" y="173.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="172" width="10" height="10" class="q m on"/>
+<rect x="554" y="172" width="10" height="10" class="q"/>
+<rect x="567" y="172" width="10" height="10" class="q"/>
+<rect x="0" y="173.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="172" width="10" height="10" class="q m on"/>
+<rect x="614" y="172" width="10" height="10" class="q"/>
+<rect x="627" y="172" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="194" width="34" height="20" class="box"/>
+<line x1="29" y1="200" x2="47.02" y2="200" class="w"/>
+<line x1="29" y1="207" x2="46.77" y2="207" class="w"/>
+<rect x="116" y="199" width="10" height="10" class="q"/>
+<rect x="129" y="199" width="10" height="10" class="q h on"/>
+<rect x="142" y="199" width="10" height="10" class="q"/>
+<rect x="176" y="199" width="10" height="10" class="q"/>
+<rect x="189" y="199" width="10" height="10" class="q"/>
+<rect x="202" y="199" width="10" height="10" class="q h on"/>
+<rect x="236" y="199" width="10" height="10" class="q"/>
+<rect x="249" y="199" width="10" height="10" class="q"/>
+<rect x="262" y="199" width="10" height="10" class="q h on"/>
+<rect x="306" y="199" width="10" height="10" class="q"/>
+<rect x="319" y="199" width="10" height="10" class="q"/>
+<rect x="332" y="199" width="10" height="10" class="q a on"/>
+<rect x="0" y="200.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="199" width="10" height="10" class="q"/>
+<rect x="494" y="199" width="10" height="10" class="q m on"/>
+<rect x="507" y="199" width="10" height="10" class="q"/>
+<rect x="0" y="200.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="199" width="10" height="10" class="q"/>
+<rect x="554" y="199" width="10" height="10" class="q"/>
+<rect x="567" y="199" width="10" height="10" class="q m on"/>
+<rect x="0" y="200.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="199" width="10" height="10" class="q"/>
+<rect x="614" y="199" width="10" height="10" class="q"/>
+<rect x="627" y="199" width="10" height="10" class="q m on"/>
+</g>
+<g class="r">
+<rect x="24" y="221" width="34" height="20" class="box"/>
+<line x1="29" y1="227" x2="45.23" y2="227" class="w"/>
+<line x1="29" y1="234" x2="36.9" y2="234" class="w"/>
+<rect x="116" y="226" width="10" height="10" class="q h on"/>
+<rect x="129" y="226" width="10" height="10" class="q"/>
+<rect x="142" y="226" width="10" height="10" class="q"/>
+<rect x="176" y="226" width="10" height="10" class="q h on"/>
+<rect x="189" y="226" width="10" height="10" class="q"/>
+<rect x="202" y="226" width="10" height="10" class="q"/>
+<rect x="236" y="226" width="10" height="10" class="q h on"/>
+<rect x="249" y="226" width="10" height="10" class="q"/>
+<rect x="262" y="226" width="10" height="10" class="q"/>
+<rect x="306" y="226" width="10" height="10" class="q a on"/>
+<rect x="319" y="226" width="10" height="10" class="q"/>
+<rect x="332" y="226" width="10" height="10" class="q"/>
+<rect x="0" y="227.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="226" width="10" height="10" class="q m on"/>
+<rect x="494" y="226" width="10" height="10" class="q"/>
+<rect x="507" y="226" width="10" height="10" class="q"/>
+<rect x="0" y="227.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="226" width="10" height="10" class="q m on"/>
+<rect x="554" y="226" width="10" height="10" class="q"/>
+<rect x="567" y="226" width="10" height="10" class="q"/>
+<rect x="0" y="227.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="226" width="10" height="10" class="q m on"/>
+<rect x="614" y="226" width="10" height="10" class="q"/>
+<rect x="627" y="226" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="248" width="34" height="20" class="box"/>
+<line x1="29" y1="254" x2="42.42" y2="254" class="w"/>
+<line x1="29" y1="261" x2="45.28" y2="261" class="w"/>
+<rect x="116" y="253" width="10" height="10" class="q"/>
+<rect x="129" y="253" width="10" height="10" class="q"/>
+<rect x="142" y="253" width="10" height="10" class="q h on"/>
+<rect x="176" y="253" width="10" height="10" class="q"/>
+<rect x="189" y="253" width="10" height="10" class="q"/>
+<rect x="202" y="253" width="10" height="10" class="q h on"/>
+<rect x="236" y="253" width="10" height="10" class="q"/>
+<rect x="249" y="253" width="10" height="10" class="q"/>
+<rect x="262" y="253" width="10" height="10" class="q h on"/>
+<rect x="306" y="253" width="10" height="10" class="q"/>
+<rect x="319" y="253" width="10" height="10" class="q"/>
+<rect x="332" y="253" width="10" height="10" class="q a on"/>
+<rect x="0" y="254.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="253" width="10" height="10" class="q"/>
+<rect x="494" y="253" width="10" height="10" class="q"/>
+<rect x="507" y="253" width="10" height="10" class="q m on"/>
+<rect x="0" y="254.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="253" width="10" height="10" class="q"/>
+<rect x="554" y="253" width="10" height="10" class="q"/>
+<rect x="567" y="253" width="10" height="10" class="q m on"/>
+<rect x="0" y="254.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="253" width="10" height="10" class="q"/>
+<rect x="614" y="253" width="10" height="10" class="q m on"/>
+<rect x="627" y="253" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="275" width="34" height="20" class="box"/>
+<line x1="29" y1="281" x2="52.03" y2="281" class="w"/>
+<line x1="29" y1="288" x2="44.66" y2="288" class="w"/>
+<rect x="116" y="280" width="10" height="10" class="q"/>
+<rect x="129" y="280" width="10" height="10" class="q h on"/>
+<rect x="142" y="280" width="10" height="10" class="q"/>
+<rect x="176" y="280" width="10" height="10" class="q"/>
+<rect x="189" y="280" width="10" height="10" class="q h on"/>
+<rect x="202" y="280" width="10" height="10" class="q"/>
+<rect x="236" y="280" width="10" height="10" class="q"/>
+<rect x="249" y="280" width="10" height="10" class="q h on"/>
+<rect x="262" y="280" width="10" height="10" class="q"/>
+<rect x="306" y="280" width="10" height="10" class="q"/>
+<rect x="319" y="280" width="10" height="10" class="q a on"/>
+<rect x="332" y="280" width="10" height="10" class="q"/>
+<rect x="0" y="281.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="280" width="10" height="10" class="q"/>
+<rect x="494" y="280" width="10" height="10" class="q"/>
+<rect x="507" y="280" width="10" height="10" class="q m on"/>
+<rect x="0" y="281.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="280" width="10" height="10" class="q"/>
+<rect x="554" y="280" width="10" height="10" class="q m on"/>
+<rect x="567" y="280" width="10" height="10" class="q"/>
+<rect x="0" y="281.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="280" width="10" height="10" class="q"/>
+<rect x="614" y="280" width="10" height="10" class="q m on"/>
+<rect x="627" y="280" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="302" width="34" height="20" class="box"/>
+<line x1="29" y1="308" x2="41.96" y2="308" class="w"/>
+<line x1="29" y1="315" x2="46.93" y2="315" class="w"/>
+<rect x="116" y="307" width="10" height="10" class="q"/>
+<rect x="129" y="307" width="10" height="10" class="q h on"/>
+<rect x="142" y="307" width="10" height="10" class="q"/>
+<rect x="176" y="307" width="10" height="10" class="q"/>
+<rect x="189" y="307" width="10" height="10" class="q h on"/>
+<rect x="202" y="307" width="10" height="10" class="q"/>
+<rect x="236" y="307" width="10" height="10" class="q"/>
+<rect x="249" y="307" width="10" height="10" class="q h on"/>
+<rect x="262" y="307" width="10" height="10" class="q"/>
+<rect x="306" y="307" width="10" height="10" class="q"/>
+<rect x="319" y="307" width="10" height="10" class="q a on"/>
+<rect x="332" y="307" width="10" height="10" class="q"/>
+<rect x="0" y="308.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="307" width="10" height="10" class="q m on"/>
+<rect x="494" y="307" width="10" height="10" class="q"/>
+<rect x="507" y="307" width="10" height="10" class="q"/>
+<rect x="0" y="308.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="307" width="10" height="10" class="q"/>
+<rect x="554" y="307" width="10" height="10" class="q m on"/>
+<rect x="567" y="307" width="10" height="10" class="q"/>
+<rect x="0" y="308.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="307" width="10" height="10" class="q"/>
+<rect x="614" y="307" width="10" height="10" class="q m on"/>
+<rect x="627" y="307" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="329" width="34" height="20" class="box"/>
+<line x1="29" y1="335" x2="48.24" y2="335" class="w"/>
+<line x1="29" y1="342" x2="44.45" y2="342" class="w"/>
+<rect x="116" y="334" width="10" height="10" class="q"/>
+<rect x="129" y="334" width="10" height="10" class="q h on"/>
+<rect x="142" y="334" width="10" height="10" class="q"/>
+<rect x="176" y="334" width="10" height="10" class="q"/>
+<rect x="189" y="334" width="10" height="10" class="q h on"/>
+<rect x="202" y="334" width="10" height="10" class="q"/>
+<rect x="236" y="334" width="10" height="10" class="q"/>
+<rect x="249" y="334" width="10" height="10" class="q h on"/>
+<rect x="262" y="334" width="10" height="10" class="q"/>
+<rect x="306" y="334" width="10" height="10" class="q"/>
+<rect x="319" y="334" width="10" height="10" class="q a on"/>
+<rect x="332" y="334" width="10" height="10" class="q"/>
+<rect x="0" y="335.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="334" width="10" height="10" class="q"/>
+<rect x="494" y="334" width="10" height="10" class="q m on"/>
+<rect x="507" y="334" width="10" height="10" class="q"/>
+<rect x="0" y="335.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="334" width="10" height="10" class="q"/>
+<rect x="554" y="334" width="10" height="10" class="q"/>
+<rect x="567" y="334" width="10" height="10" class="q m on"/>
+<rect x="0" y="335.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="334" width="10" height="10" class="q"/>
+<rect x="614" y="334" width="10" height="10" class="q m on"/>
+<rect x="627" y="334" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="356" width="34" height="20" class="box"/>
+<line x1="29" y1="362" x2="48.76" y2="362" class="w"/>
+<line x1="29" y1="369" x2="50.2" y2="369" class="w"/>
+<rect x="116" y="361" width="10" height="10" class="q"/>
+<rect x="129" y="361" width="10" height="10" class="q h on"/>
+<rect x="142" y="361" width="10" height="10" class="q"/>
+<rect x="176" y="361" width="10" height="10" class="q"/>
+<rect x="189" y="361" width="10" height="10" class="q h on"/>
+<rect x="202" y="361" width="10" height="10" class="q"/>
+<rect x="236" y="361" width="10" height="10" class="q"/>
+<rect x="249" y="361" width="10" height="10" class="q h on"/>
+<rect x="262" y="361" width="10" height="10" class="q"/>
+<rect x="306" y="361" width="10" height="10" class="q"/>
+<rect x="319" y="361" width="10" height="10" class="q a on"/>
+<rect x="332" y="361" width="10" height="10" class="q"/>
+<rect x="0" y="362.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="361" width="10" height="10" class="q"/>
+<rect x="494" y="361" width="10" height="10" class="q"/>
+<rect x="507" y="361" width="10" height="10" class="q m on"/>
+<rect x="0" y="362.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="361" width="10" height="10" class="q"/>
+<rect x="554" y="361" width="10" height="10" class="q m on"/>
+<rect x="567" y="361" width="10" height="10" class="q"/>
+<rect x="0" y="362.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="361" width="10" height="10" class="q"/>
+<rect x="614" y="361" width="10" height="10" class="q m on"/>
+<rect x="627" y="361" width="10" height="10" class="q"/>
+</g>
+<g class="r">
+<rect x="24" y="383" width="34" height="20" class="box"/>
+<line x1="29" y1="389" x2="46.91" y2="389" class="w"/>
+<line x1="29" y1="396" x2="45.24" y2="396" class="w"/>
+<rect x="116" y="388" width="10" height="10" class="q h on"/>
+<rect x="129" y="388" width="10" height="10" class="q"/>
+<rect x="142" y="388" width="10" height="10" class="q"/>
+<rect x="176" y="388" width="10" height="10" class="q"/>
+<rect x="189" y="388" width="10" height="10" class="q h on"/>
+<rect x="202" y="388" width="10" height="10" class="q"/>
+<rect x="236" y="388" width="10" height="10" class="q"/>
+<rect x="249" y="388" width="10" height="10" class="q h on"/>
+<rect x="262" y="388" width="10" height="10" class="q"/>
+<rect x="306" y="388" width="10" height="10" class="q"/>
+<rect x="319" y="388" width="10" height="10" class="q a on"/>
+<rect x="332" y="388" width="10" height="10" class="q"/>
+<rect x="0" y="389.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="481" y="388" width="10" height="10" class="q"/>
+<rect x="494" y="388" width="10" height="10" class="q m on"/>
+<rect x="507" y="388" width="10" height="10" class="q"/>
+<rect x="0" y="389.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="541" y="388" width="10" height="10" class="q"/>
+<rect x="554" y="388" width="10" height="10" class="q m on"/>
+<rect x="567" y="388" width="10" height="10" class="q"/>
+<rect x="0" y="389.5" width="7" height="7" class="f" visibility="hidden"/>
+<rect x="601" y="388" width="10" height="10" class="q"/>
+<rect x="614" y="388" width="10" height="10" class="q m on"/>
+<rect x="627" y="388" width="10" height="10" class="q"/>
+</g>
+<g class="run">
+<text x="716" y="195" class="e">Run 1</text>
+<g class="res" visibility="visible">
+<line x1="730" y1="190" x2="934.17" y2="190" class="o35"/>
+<circle cx="934.17" cy="190" r="6" class="rd"/>
+<circle cx="898.33" cy="340" r="5" class="ld"/>
+</g></g>
+<g class="run">
+<text x="716" y="223" class="e">Run 2</text>
+<g class="res" visibility="visible">
+<line x1="730" y1="218" x2="1021.67" y2="218" class="o35"/>
+<circle cx="1021.67" cy="218" r="6" class="rd"/>
+<circle cx="963.33" cy="340" r="5" class="ld"/>
+</g></g>
+<g class="run">
+<text x="716" y="251" class="e">Run 3</text>
+<g class="res" visibility="visible">
+<line x1="730" y1="246" x2="1021.67" y2="246" class="o35"/>
+<circle cx="1021.67" cy="246" r="6" class="rd"/>
+<circle cx="876.67" cy="340" r="5" class="ld"/>
+</g></g>
+</g>
+</svg>
