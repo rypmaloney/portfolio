@@ -1,52 +1,61 @@
-# ryanpmaloney.com
+# Portfolio
 
-Ryan Maloney's portfolio: one page with his path, three case studies with animated diagrams, earlier work, skills and contact.
+My portfolio site, [ryanpmaloney.com](https://ryanpmaloney.com/). It's one page: where I've worked, three case studies from Fishtank with animated diagrams, a few earlier projects, and how to reach me.
 
-It is plain HTML, CSS and JavaScript. There is no build step and there are no dependencies. Netlify publishes the repo root (`netlify.toml`).
+This used to be a React app. Now it's plain HTML, CSS and JS with no dependencies. The old Create React App setup had rotted, and a one-page site doesn't need any of it. The ribbon that runs down the page and the three charts are drawn in code.
 
-## Preview
+To look at it locally, open `index.html` in a browser. Nothing needs a server.
 
-Open `index.html` in a browser. Nothing needs a server.
+## How it's put together
 
-```bash
-open index.html
-```
+- index.html: the page. The charts and the ribbon's still drawings get pasted in by the scripts in tools/.
+- css/site.css: all the styles, including the fonts and print.
+- js/ribbon.js: the ribbon, drawn on a canvas as you scroll.
+- js/charts.js: plays and pauses the charts, starts them when they're on screen, and respects reduced motion.
+- js/chart-*.js: one animation per chart.
+- charts/*.svg: each chart's finished drawing. This is what shows with JavaScript off, with reduced motion on, or when you print.
+- fonts/: Besley and Literata, self-hosted.
+- resume/: the resume PDF, built from the web variant in my resume repo.
+- tools/: scripts for me. Not part of the site.
 
-## What is where
-
-| Path | What it holds |
-|---|---|
-| `index.html` | The page. The three charts and the two ribbon still drawings are inlined into it by the tools below. |
-| `css/site.css` | All styles, including the self-hosted fonts and print styles. |
-| `js/ribbon.js` | The ribbon: a band of text drawn on a canvas that follows the page down as it scrolls. |
-| `js/charts.js` | The chart runner: play and pause, start when on screen, reduced motion. |
-| `js/chart-*.js` | One animation per chart. |
-| `charts/*.svg` | Each chart's finished drawing. This is what shows with scripts off, under reduced motion and in print. |
-| `fonts/` | Besley and Literata, Latin subset, under the SIL Open Font License (`OFL-*.txt`). |
-| `resume/` | The resume PDF, built from the `web` variant in Ryan's resume repo. |
-| `tools/` | Developer scripts. They are not part of the page. `tools/chart-gen/` regenerates the student and evals charts' SVG from their animation code; the agent chart's SVG is edited by hand. |
+Netlify copies only the site's files into build/ and publishes that (see netlify.toml), so tools/ and this README aren't public.
 
 ## Changing things
 
-- **A chart:** edit `charts/<name>.svg` or `js/chart-<name>.js`, then run `python3 tools/inline-charts.py`. To work on one chart alone, `python3 tools/inline-charts.py --preview <name>` writes `charts/_preview-<name>.html`.
-- **The copy or the layout:** after the change, run `python3 tools/make-still.py`. The ribbon's path follows the layout, so its still drawings for scripts-off visitors must be redrawn.
-- **Facts:** `python3 tools/check-facts.py` compares every role, date and employer with the resume's `data/master.yaml` and fails on any `[bracketed]` placeholder.
-- **Contrast:** `python3 tools/check-contrast.py` checks every text and background pair in both colour schemes against WCAG AA.
-- **Screenshots:** `tools/shoot.sh <out.png> [query] [1 light | 0 dark] [width] [height]`.
+After editing a chart:
 
-## Query flags for checking
+```bash
+python3 tools/inline-charts.py
+```
 
-| Flag | Effect |
-|---|---|
-| `?t=0.4` | Scrolls the page to that fraction, for ribbon screenshots. |
-| `?ct=6` | Freezes every chart 6 seconds into its loop. |
-| `?fps=1` | Shows the frame rate. |
-| `?still=1` | Writes the ribbon's still drawings into the page, for `make-still.py`. |
+Add `--preview <name>` to get a page with just that chart. tools/chart-gen/ rebuilds the student and evals charts' SVG from their animation code. The agent chart's SVG I edit by hand.
+
+After changing copy or layout, redraw the ribbon stills, since the ribbon's path follows the layout:
+
+```bash
+python3 tools/make-still.py
+```
+
+Before deploying:
+
+```bash
+python3 tools/check-facts.py
+python3 tools/check-contrast.py
+```
+
+The first checks every role and date against master.yaml in my resume repo, and fails on any [bracketed] placeholder. The second checks text contrast in light and dark mode.
+
+## Query flags
+
+- ?t=0.4 scrolls to that point in the page, for ribbon screenshots.
+- ?ct=6 freezes every chart 6 seconds into its loop.
+- ?fps=1 shows the frame rate.
+- ?still=1 writes out the ribbon's still drawings, for make-still.py.
+
+tools/shoot.sh takes screenshots with headless Chrome.
 
 ## Page weight
 
-Measured 2026-12-10: the page's HTML, CSS and scripts are 364 KB, or 109 KB gzipped. Most of the HTML is the ribbon's still drawings for visitors without scripts. The three fonts add 206 KB. A first visit loads about 315 KB and makes no request to another host.
-
-## Credits
+The HTML, CSS and JS come to 109 KB gzipped. Most of that is the ribbon stills for visitors without JavaScript. The fonts add 206 KB. Nothing loads from another host.
 
 Fonts: [Besley](https://github.com/indestructible-type/Besley) and [Literata](https://github.com/googlefonts/literata), SIL Open Font License 1.1.
