@@ -1,8 +1,10 @@
-# Plain static site: no build step. This file overrides the build settings in the
-# Netlify dashboard (the old site ran "npm run build" and published build/).
+# Plain static site. The "build" only copies the files the page needs into build/,
+# so tools/, charts/ and the README are not published. Publishing build/ also matches
+# the dashboard's publish setting left from the old React site, which Netlify used
+# even when this file said publish = "." (failed deploy, 2026-12-10).
 [build]
-  publish = "."
-  command = "echo 'No build step'"
+  publish = "build"
+  command = "rm -rf build && mkdir build && cp -R index.html favicon.svg og.png css js fonts resume build/"
 
 [[headers]]
   for = "/*"
