@@ -7,7 +7,7 @@ import os, re, sys
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 css = open(os.path.join(root, "css", "site.css")).read()
 light_block = re.search(r":root\s*\{(.*?)\n\}", css, re.S).group(1)
-dark_block = re.search(r"prefers-color-scheme: dark\)\s*\{\s*:root\s*\{(.*?)\}", css, re.S).group(1)
+dark_block = re.search(r"prefers-color-scheme: dark\)\s*\{\s*:root[^{]*\{(.*?)\}", css, re.S).group(1)
 def parse(b): return dict(re.findall(r"--([\w-]+):\s*(#[0-9A-Fa-f]{6})", b))
 light = parse(light_block); dark = {**light, **parse(dark_block)}
 
