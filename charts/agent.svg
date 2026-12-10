@@ -1,0 +1,204 @@
+<svg class="ch" id="ch-agent" viewBox="0 0 1110 490" role="img" aria-labelledby="ch-agent-t ch-agent-d" xmlns="http://www.w3.org/2000/svg">
+<title id="ch-agent-t">AI research agent: data in, then a question round the loop</title>
+<desc id="ch-agent-d">Two stages. First, data goes in: curriculum, lesson pages, company pages and video captions are split into passages and stored in a database. Second, a question from Slack or chat goes round a loop: the agent plans its searches, runs up to eight searches of the database at once, reads what came back, and decides whether it has enough to answer. If not it goes round again, up to six rounds. Then the answer comes out with its sources. The questions shown are sample values.</desc>
+<style>
+#ch-agent text{fill:var(--ink);font:400 15px var(--serif)}
+#ch-agent .s{font:700 16px var(--slab)}
+#ch-agent .b{font-weight:600}
+#ch-agent .c{text-anchor:middle}
+#ch-agent .e{text-anchor:end}
+#ch-agent .k{fill:none;stroke:var(--ink);stroke-width:1}
+#ch-agent .w{stroke-width:1.5}
+#ch-agent .w4{stroke-width:1.4}
+#ch-agent .box{fill:none;stroke:var(--ink);stroke-width:1.2}
+#ch-agent .grid{fill:var(--ink);fill-opacity:.14;stroke:var(--ink);stroke-opacity:.4;stroke-width:1}
+#ch-agent .sq{fill:none;stroke:var(--ink);stroke-width:1}
+#ch-agent .src,#ch-agent .doc{fill:var(--c-blue);stroke:var(--ink);stroke-width:1.5}
+#ch-agent .fi{fill:var(--ink)}
+#ch-agent .ps{fill:var(--paper);stroke:var(--ink);stroke-width:1}
+#ch-agent .cell{fill:var(--c-blue);stroke:var(--ink);stroke-width:1}
+#ch-agent .pip,#ch-agent .rs{fill:var(--c-red)}
+#ch-agent .st{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+#ch-agent .st.on{fill:var(--c-red)}
+#ch-agent .q{fill:var(--ink);stroke:var(--paper);stroke-width:1.5}
+#ch-agent .ans{fill:var(--paper);stroke:var(--ink);stroke-width:1.2}
+#ch-agent .al{stroke:var(--ink);stroke-width:1.6}
+#ch-agent .lp *{fill-opacity:var(--f,1);stroke-opacity:var(--f,1)}
+#ch-agent .mk circle{fill:var(--ink)}
+#ch-agent .mk text{fill:var(--paper);font:700 13px var(--slab);text-anchor:middle}
+</style>
+<text x="20" y="26" class="s">1. Data goes in</text>
+<path class="k w" d="M20 36L400 36"/>
+<text x="450" y="26" class="s">2. A question goes round the loop</text>
+<path class="k w" d="M450 36L1100 36"/>
+<circle class="src" cx="28" cy="70" r="5"/>
+<text x="42" y="75">Curriculum API</text>
+<path class="k" stroke-opacity="0.22" d="M172 70L207 112L222 112"/>
+<circle class="src" cx="28" cy="98" r="5"/>
+<text x="42" y="103">Lesson pages</text>
+<path class="k" stroke-opacity="0.22" d="M172 98L207 112L222 112"/>
+<circle class="src" cx="28" cy="126" r="5"/>
+<text x="42" y="131">Company pages</text>
+<path class="k" stroke-opacity="0.22" d="M172 126L207 112L222 112"/>
+<circle class="src" cx="28" cy="154" r="5"/>
+<text x="42" y="159">Video captions</text>
+<path class="k" stroke-opacity="0.22" d="M172 154L207 112L222 112"/>
+<rect class="box" x="222" y="96" width="26" height="32"/>
+<path class="k w4" d="M227 105L243 105"/>
+<path class="k w4" d="M227 112L240 112"/>
+<path class="k w4" d="M227 119L243 119"/>
+<path class="k" stroke-opacity="0.6" d="M252 112L264 112"/>
+<path class="sq" d="M268 108h8v8h-8ZM280 108h8v8h-8ZM292 108h8v8h-8Z"/>
+<text x="200" y="152">Split into passages</text>
+<path class="k" stroke-opacity="0.5" d="M302 112L340 112L340 302"/>
+<path class="fi" d="M340 308L335.5 299L344.5 299Z"/>
+<text x="20" y="204">Re-indexed weekly,</text>
+<text x="20" y="226">unchanged text skipped</text>
+<text x="130" y="298" class="s">Database</text>
+<path class="grid" d="M130 310h8v8h-8ZM130 320h8v8h-8ZM130 330h8v8h-8ZM130 340h8v8h-8ZM130 350h8v8h-8ZM130 360h8v8h-8ZM140 310h8v8h-8ZM140 320h8v8h-8ZM140 330h8v8h-8ZM140 340h8v8h-8ZM140 350h8v8h-8ZM140 360h8v8h-8ZM150 310h8v8h-8ZM150 320h8v8h-8ZM150 330h8v8h-8ZM150 340h8v8h-8ZM150 350h8v8h-8ZM150 360h8v8h-8ZM160 310h8v8h-8ZM160 320h8v8h-8ZM160 330h8v8h-8ZM160 340h8v8h-8ZM160 350h8v8h-8ZM160 360h8v8h-8ZM170 310h8v8h-8ZM170 320h8v8h-8ZM170 330h8v8h-8ZM170 340h8v8h-8ZM170 350h8v8h-8ZM170 360h8v8h-8ZM180 310h8v8h-8ZM180 320h8v8h-8ZM180 330h8v8h-8ZM180 340h8v8h-8ZM180 350h8v8h-8ZM180 360h8v8h-8ZM190 310h8v8h-8ZM190 320h8v8h-8ZM190 330h8v8h-8ZM190 340h8v8h-8ZM190 350h8v8h-8ZM190 360h8v8h-8ZM200 310h8v8h-8ZM200 320h8v8h-8ZM200 330h8v8h-8ZM200 340h8v8h-8ZM200 350h8v8h-8ZM200 360h8v8h-8ZM210 310h8v8h-8ZM210 320h8v8h-8ZM210 330h8v8h-8ZM210 340h8v8h-8ZM210 350h8v8h-8ZM210 360h8v8h-8ZM220 310h8v8h-8ZM220 320h8v8h-8ZM220 330h8v8h-8ZM220 340h8v8h-8ZM220 350h8v8h-8ZM220 360h8v8h-8ZM230 310h8v8h-8ZM230 320h8v8h-8ZM230 330h8v8h-8ZM230 340h8v8h-8ZM230 350h8v8h-8ZM230 360h8v8h-8ZM240 310h8v8h-8ZM240 320h8v8h-8ZM240 330h8v8h-8ZM240 340h8v8h-8ZM240 350h8v8h-8ZM240 360h8v8h-8ZM250 310h8v8h-8ZM250 320h8v8h-8ZM250 330h8v8h-8ZM250 340h8v8h-8ZM250 350h8v8h-8ZM250 360h8v8h-8ZM260 310h8v8h-8ZM260 320h8v8h-8ZM260 330h8v8h-8ZM260 340h8v8h-8ZM260 350h8v8h-8ZM260 360h8v8h-8ZM270 310h8v8h-8ZM270 320h8v8h-8ZM270 330h8v8h-8ZM270 340h8v8h-8ZM270 350h8v8h-8ZM270 360h8v8h-8ZM280 310h8v8h-8ZM280 320h8v8h-8ZM280 330h8v8h-8ZM280 340h8v8h-8ZM280 350h8v8h-8ZM280 360h8v8h-8ZM290 310h8v8h-8ZM290 320h8v8h-8ZM290 330h8v8h-8ZM290 340h8v8h-8ZM290 350h8v8h-8ZM290 360h8v8h-8ZM300 310h8v8h-8ZM300 320h8v8h-8ZM300 330h8v8h-8ZM300 340h8v8h-8ZM300 350h8v8h-8ZM300 360h8v8h-8ZM310 310h8v8h-8ZM310 320h8v8h-8ZM310 330h8v8h-8ZM310 340h8v8h-8ZM310 350h8v8h-8ZM310 360h8v8h-8ZM320 310h8v8h-8ZM320 320h8v8h-8ZM320 330h8v8h-8ZM320 340h8v8h-8ZM320 350h8v8h-8ZM320 360h8v8h-8ZM330 310h8v8h-8ZM330 320h8v8h-8ZM330 330h8v8h-8ZM330 340h8v8h-8ZM330 350h8v8h-8ZM330 360h8v8h-8ZM340 310h8v8h-8ZM340 320h8v8h-8ZM340 330h8v8h-8ZM340 340h8v8h-8ZM340 350h8v8h-8ZM340 360h8v8h-8ZM350 310h8v8h-8ZM350 320h8v8h-8ZM350 330h8v8h-8ZM350 340h8v8h-8ZM350 350h8v8h-8ZM350 360h8v8h-8ZM360 310h8v8h-8ZM360 320h8v8h-8ZM360 330h8v8h-8ZM360 340h8v8h-8ZM360 350h8v8h-8ZM360 360h8v8h-8ZM370 310h8v8h-8ZM370 320h8v8h-8ZM370 330h8v8h-8ZM370 340h8v8h-8ZM370 350h8v8h-8ZM370 360h8v8h-8ZM380 310h8v8h-8ZM380 320h8v8h-8ZM380 330h8v8h-8ZM380 340h8v8h-8ZM380 350h8v8h-8ZM380 360h8v8h-8ZM390 310h8v8h-8ZM390 320h8v8h-8ZM390 330h8v8h-8ZM390 340h8v8h-8ZM390 350h8v8h-8ZM390 360h8v8h-8Z"/>
+<text x="130" y="394">Passages, found by meaning,</text>
+<text x="130" y="414">by words or by lesson tags</text>
+<path class="k w" stroke-opacity="0.75" d="M720 110L620 110L613.28 110.38L606.65 111.5L600.18 113.37L593.97 115.94L588.08 119.2L582.59 123.09L577.57 127.57L573.09 132.59L569.2 138.08L565.94 143.97L563.37 150.18L561.5 156.65L560.38 163.28L560 170L560 290L560.38 296.72L561.5 303.35L563.37 309.82L565.94 316.03L569.2 321.92L573.09 327.41L577.57 332.43L582.59 336.91L588.08 340.8L593.97 344.06L600.18 346.63L606.65 348.5L613.28 349.62L620 350L820 350L826.72 349.62L833.35 348.5L839.82 346.63L846.03 344.06L851.92 340.8L857.41 336.91L862.43 332.43L866.91 327.41L870.8 321.92L874.06 316.03L876.63 309.82L878.5 303.35L879.62 296.72L880 290L880 170L879.62 163.28L878.5 156.65L876.63 150.18L874.06 143.97L870.8 138.08L866.91 132.59L862.43 127.57L857.41 123.09L851.92 119.2L846.03 115.94L839.82 113.37L833.35 111.5L826.72 110.38L820 110L720 110"/>
+<path class="fi" d="M606 110L615 105.5L615 114.5Z"/>
+<path class="fi" d="M560 300L555.5 291L564.5 291Z"/>
+<path class="fi" d="M834 350L825 354.5L825 345.5Z"/>
+<path class="fi" d="M880 160L884.5 169L875.5 169Z"/>
+<text x="720" y="62" class="c">Question from Slack or chat</text>
+<path class="k w" stroke-opacity="0.75" d="M720 70L720 100"/>
+<path class="fi" d="M720 108L715.5 99L724.5 99Z"/>
+<path class="k w" stroke-opacity="0.75" d="M540 230L470 230L470 340L414 340"/>
+<path class="fi" d="M404 340L413 335.5L413 344.5Z"/>
+<path class="fi" d="M548 230L539 234.5L539 225.5Z"/>
+<text x="546" y="196" class="e">up to 8 searches</text>
+<text x="546" y="214" class="e">at once</text>
+<text x="590" y="142">Plans its searches</text>
+<text x="582" y="235">Searches</text>
+<text x="720" y="328" class="c">Reads what came back</text>
+<text x="860" y="235" class="e">Enough to answer?</text>
+<text x="890" y="176">no</text>
+<text x="898" y="222">yes</text>
+<path class="k w" stroke-opacity="0.75" d="M893 230L958 230"/>
+<path class="fi" d="M966 230L957 234.5L957 225.5Z"/>
+<text x="1012" y="226">Answer, with</text>
+<text x="1012" y="246">its sources</text>
+<text x="450" y="470">Sample questions, real limits</text>
+<g class="s1">
+<g>
+<circle class="doc" r="3.5" cx="0" cy="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+</g>
+<g>
+<circle class="doc" r="3.5" cx="0" cy="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="264" y="298" visibility="visible"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="354" y="298" visibility="visible"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="336" y="262" visibility="visible"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+</g>
+<g>
+<circle class="doc" r="3.5" cx="0" cy="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+</g>
+<g>
+<circle class="doc" r="3.5" cx="0" cy="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+<rect class="ps" width="8" height="8" x="0" y="0" visibility="hidden"/><rect class="fi" width="8" height="8" x="0" y="0" visibility="hidden"/>
+</g>
+</g>
+<g class="mk">
+<circle cx="590" cy="84" r="10.5"/><text x="590" y="88.5">1</text>
+<circle cx="440" cy="316" r="10.5"/><text x="440" y="320.5">2</text>
+<circle cx="334" cy="409" r="10.5"/><text x="334" y="413.5">3</text>
+<circle cx="904" cy="258" r="10.5"/><text x="904" y="262.5">4</text>
+</g>
+<g class="lp">
+<g class="cells">
+<rect class="cell" width="8" height="8" x="260" y="340" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="270" y="360" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="260" y="360" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="240" y="310" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="320" y="350" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="210" y="330" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="380" y="330" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="200" y="350" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="340" y="320" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="200" y="340" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="230" y="310" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="250" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="140" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="130" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="250" y="330" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="330" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="250" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="170" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="320" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="200" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="320" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="140" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="130" y="330" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="280" y="310" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="230" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="330" y="330" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="150" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="280" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="370" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="390" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="290" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="290" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="200" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="200" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="390" y="330" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="320" y="310" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="230" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="200" y="350" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="310" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="140" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="200" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="140" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="290" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="280" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="290" y="340" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="170" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="360" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="390" y="330" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="360" y="350" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="320" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="180" y="320" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="380" y="360" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="170" y="310" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="270" y="330" visibility="hidden"/></g>
+<g class="pips"><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/><rect class="pip" width="7" height="7" x="0" y="0" visibility="hidden"/></g>
+<g class="stns"><circle class="st" r="11" cx="650" cy="110"/><circle class="st" r="11" cx="560" cy="230.05"/><circle class="st" r="11" cx="720.1" cy="350"/><circle class="st" r="11" cx="880" cy="229.85"/></g>
+<text class="rnd b c" x="720" y="188" visibility="visible">Round 2 of up to 6</text>
+<text class="evn c" x="720" y="298" visibility="visible">7 passages found</text>
+<g class="evs"><rect class="cell" width="8" height="8" x="661" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="671" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="681" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="691" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="701" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="711" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="721" y="258" visibility="visible"/>
+<rect class="cell" width="8" height="8" x="731" y="258" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="741" y="258" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="751" y="258" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="761" y="258" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="771" y="258" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="661" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="671" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="681" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="691" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="701" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="711" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="721" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="731" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="741" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="751" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="761" y="268" visibility="hidden"/>
+<rect class="cell" width="8" height="8" x="771" y="268" visibility="hidden"/></g>
+<circle class="q" r="6" cx="561.43" cy="302.91" visibility="visible"/>
+<g class="ans-g" visibility="hidden"><rect class="ans" x="968" y="210" width="34" height="40"/><line class="al" x1="973" y1="219" x2="973" y2="219" visibility="hidden"/><line class="al" x1="973" y1="226.5" x2="973" y2="226.5" visibility="hidden"/><line class="al" x1="973" y1="234" x2="973" y2="234" visibility="hidden"/><line class="al" x1="973" y1="241.5" x2="973" y2="241.5" visibility="hidden"/><rect class="rs" x="993" y="216.5" width="5" height="5" visibility="hidden"/><rect class="rs" x="993" y="224" width="5" height="5" visibility="hidden"/><rect class="rs" x="993" y="231.5" width="5" height="5" visibility="hidden"/><rect class="rs" x="993" y="239" width="5" height="5" visibility="hidden"/></g>
+</g>
+</svg>
