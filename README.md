@@ -17,7 +17,7 @@ To look at it locally, open `index.html` in a browser. Nothing needs a server.
 - js/map-live.js and js/map-data.js: the Turners Falls map. The map itself is an SVG in index.html. The script draws wind, river flow and lights on top, using live readings from Open-Meteo and USGS.
 - charts/*.svg: each chart's finished drawing. This is what shows with JavaScript off, with reduced motion on, or when you print.
 - fonts/: Besley and Literata, self-hosted.
-- img/: the one photo, a screenshot of Infinite Leaves.
+- img/: one screenshot for each Earlier work project, 900 by 600.
 - resume/: the resume PDF, built from the web variant in my resume repo.
 - tools/: scripts for me. Not part of the site.
 
