@@ -4,7 +4,7 @@
 # even when this file said publish = "." (failed deploy, 2026-12-10).
 [build]
   publish = "build"
-  command = "rm -rf build && mkdir build && cp -R index.html favicon.svg og.png css js fonts resume build/"
+  command = "rm -rf build && mkdir build && cp -R index.html favicon.svg og.png css js fonts img resume build/"
 
 [[headers]]
   for = "/*"
