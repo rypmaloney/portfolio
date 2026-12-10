@@ -774,6 +774,7 @@
       if (was && !reduced) resume(); else requestStill();
     }
     if (mqReduce.addEventListener) { mqReduce.addEventListener('change', onMode); mqDark.addEventListener('change', onMode); }
+    document.addEventListener('themechange', onMode);
     if (document.fonts && document.fonts.ready) {
       document.fonts.load('500 12px Literata').then(function () { return document.fonts.ready; }).then(onResize, function () {});
     }

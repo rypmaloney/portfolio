@@ -28,8 +28,9 @@
   --c-red: #DC5433;
   --c-blue: #B7C4CC;
 }
+/* dark: follows the system unless the reader picked Light (theme.js); also on when they picked Dark */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --paper: #1E242C;
     --ink: #F2EAD6;
     --rule: #F2EAD6;
@@ -45,6 +46,23 @@
     --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.95 0 0 0 0 0.91 0 0 0 0 0.81 2.6 0 0 0 -1.82'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1E242C;
+  --ink: #F2EAD6;
+  --rule: #F2EAD6;
+  --link: #F2EAD6;
+  --accent-text: #FF9B7D;
+  --focus: #FF9B7D;
+  --band: #F2EAD6;
+  --band-dark: #07090B;
+  --band-line: #07090B;
+  --band-shadow: rgba(0, 0, 0, 0.5);
+  --c-red: #E0603F;
+  --c-blue: #5E7180;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.95 0 0 0 0 0.91 0 0 0 0 0.81 2.6 0 0 0 -1.82'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+:root[data-theme="light"] { color-scheme: light; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
@@ -260,8 +278,161 @@ ol.hard li::before { content: counter(n); position: absolute; left: 0; top: 0.2e
 }
 
 /* ---------- print: no ribbon, no motion, charts in their finished state ---------- */
+/* ---------- Path: the Fishtank roles as steps; everything before Fishtank in one line ---------- */
+/* The drawing, the phone list and the "Before Fishtank" line are visual. Screen readers get the
+   full list (.path-list.vh), which tools/check-facts.py also reads. */
+.path-tl { max-width: 60rem; }
+.path-tl svg.tl { display: block; width: 100%; height: auto; overflow: visible; }
+.path-tl .tl text { font-family: var(--serif); fill: var(--ink); }
+.path-tl .tl .rt { font-family: var(--slab); font-weight: 700; }
+.path-tl .tl .t-lead { font-size: 21px; font-weight: 800; }
+.path-tl .tl .t-mid { font-size: 19px; }
+.path-tl .tl .t-low { font-size: 16px; font-weight: 600; }
+.path-tl .tl .dt { font-size: 14px; font-style: italic; }
+.path-tl .tl .yr { font-size: 13px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.path-tl .tl .org { font-family: var(--slab); font-weight: 700; font-size: 15px; }
+.path-tl .tl .ax { stroke: var(--ink); stroke-width: 1; opacity: 0.45; }
+.path-tl .tl .br { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.path-tl .tl .st { fill: none; stroke: var(--ink); stroke-width: 4; }
+.path-tl .tl .st.now { stroke: var(--c-red); stroke-width: 7; }
+.path-tl .tl .jn { fill: var(--paper); stroke: var(--ink); stroke-width: 2.5; }
+.path-tl .tl .end { fill: var(--c-red); stroke: var(--ink); stroke-width: 2; }
+.path-before { margin: 1.25rem 0 0; max-width: 46rem; font-size: 1rem; }
+.path-before b { font-family: var(--slab); font-weight: 700; }
+.path-phone { display: none; }
+.path-phone .o { font-family: var(--slab); font-weight: 700; font-size: 1.25rem; margin: 0 0 0.75rem; }
+.path-phone .o span { font-family: var(--serif); font-weight: 400; font-size: 1rem; margin-left: 0.5rem; }
+.path-phone .steps { list-style: none; margin: 0; padding: 0; }
+.path-phone .steps li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); column-gap: 0.9rem; align-items: baseline; padding: 0.5rem 0; border-top: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); }
+.path-phone .bar { grid-row: span 2; align-self: center; justify-self: end; width: calc(var(--y) * 1.1rem); height: 0.9rem; border: 1.5px solid var(--ink); background: var(--c-blue); }
+.path-phone .ld .bar { background: var(--c-red); height: 1.4rem; }
+.path-phone .ro { font-family: var(--slab); }
+.path-phone .ld .ro { font-weight: 800; font-size: 1.375rem; line-height: 1.15; }
+.path-phone .dv .ro { font-weight: 700; font-size: 1.25rem; }
+.path-phone .pm .ro { font-weight: 600; font-size: 1.0625rem; }
+.path-phone .dd { font-style: italic; font-size: 0.9375rem; }
+@media (max-width: 620px) {
+  .path-tl svg.tl { display: none; }
+  .path-phone { display: block; }
+}
+
+/* ---------- Case studies: summary, chart, then stack, decision and notes ---------- */
+.case-detail { grid-column: 2; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr); gap: 1rem 3rem; margin-top: 1.75rem; align-items: start; }
+.case-detail ol.hard { margin: 0; grid-template-columns: 1fr; gap: 0.8rem; }
+.case-rest p:last-child { margin-bottom: 0; }
+.case figure.chart { margin-top: 1.75rem; }
+@media (max-width: 900px) { .case-detail { grid-column: 1; grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Theme control, under the hero links ---------- */
+.theme-row { margin-top: 0.9rem; }
+.theme { display: inline-flex; border: 1px solid var(--rule); font: 500 0.75rem/1 var(--slab); }
+.theme button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0.22rem 0.5rem; cursor: pointer; }
+.theme button + button { border-left: 1px solid var(--rule); }
+.theme button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.theme button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+html:not(.js) .theme-row { display: none; }
+
+/* ---------- Turners Falls: after main, so the ribbon ends above it ---------- */
+/* The section must not use the class "map": .map below positions the drawing absolutely. */
+.page > .sec.place { width: var(--col); margin: 4rem auto 0; padding: 1rem 0 4rem; position: relative; z-index: 2; display: block; }
+.credit span { display: block; }
+/* ---------- the map: one figure, in the map's own inks ---------- */
+/* the map's inks: on the root, because the live layer reads them from there */
+:root {
+  --land: var(--paper);
+  --water: #2c4c86; --wood: #6f8f58; --rust: #ad4226; --small: #c27255; --line: #1d1a16; --run: #dcd5c2;
+  --lamp: transparent; --live: #ee4a1f; --flow: rgba(241, 231, 207, 0.72); --spill: #f6efdd; --shade: #d6ccb6;
+  --on-water: #e9eef7; --grain-a: 0.3; --grain-b: 0.32;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --water: #34465f; --wood: #121a24; --rust: #2f4059; --small: #27344a; --line: #9ba7b9; --run: #2c394c;
+    --lamp: #f4bb45; --live: #ff5527; --flow: rgba(160, 180, 208, 0.62); --spill: #c6d3e6; --shade: #8c93a3;
+    --grain-a: 0; --grain-b: 0.07;}
+}
+:root[data-theme="dark"] {
+  --water: #34465f; --wood: #121a24; --rust: #2f4059; --small: #27344a; --line: #9ba7b9; --run: #2c394c;
+  --lamp: #f4bb45; --live: #ff5527; --flow: rgba(160, 180, 208, 0.62); --spill: #c6d3e6; --shade: #8c93a3;
+  --grain-a: 0; --grain-b: 0.07;}
+
+.map-note { max-width: 36rem; margin: 0 0 0.8rem; }
+.mapwrap {
+  position: relative; overflow: hidden; pointer-events: none;
+  aspect-ratio: 2 / 1;
+  margin: 0 0 0.6rem;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+.map { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+/* no ancestor in these selectors, as in the map's first home */
+path[class^="m-"] { vector-effect: non-scaling-stroke; fill: none; stroke: none; }
+.m-wood { fill: var(--wood) !important; }
+.m-water { fill: var(--water) !important; }
+.m-stream { stroke: var(--water) !important; stroke-width: 1.1px; }
+.m-apron { fill: var(--run) !important; }
+.m-taxi { stroke: var(--run) !important; stroke-width: 2.2px; }
+.m-runcase { stroke: var(--line) !important; stroke-width: 7.6px; }
+.m-runway { stroke: var(--run) !important; stroke-width: 6px; }
+.m-bridge { stroke: var(--land) !important; stroke-width: 5px; }
+.m-minor { stroke: var(--line) !important; stroke-width: 0.75px; }
+.m-major { stroke: var(--line) !important; stroke-width: 1.5px; }
+.m-rail { stroke: var(--line) !important; stroke-width: 0.8px; }
+.m-ties { stroke: var(--line) !important; stroke-width: 3.6px; stroke-dasharray: 1 5; }
+.m-dam { stroke: var(--line) !important; stroke-width: 2.6px; }
+.m-fishway { stroke: var(--line) !important; stroke-width: 1px; stroke-dasharray: 3 2; }
+.m-small, .m-lit { fill: var(--small) !important; }
+.m-big { fill: var(--rust) !important; }
+.m-lamps, .m-rwlights { fill: var(--lamp) !important; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .m-lit { fill: var(--lamp) !important;}
+  :root:not([data-theme="light"]) .m-minor { stroke-width: 0.6px;}
+  :root:not([data-theme="light"]) .m-major { stroke-width: 1.2px;}
+}
+:root[data-theme="dark"] .m-lit { fill: var(--lamp) !important;}
+:root[data-theme="dark"] .m-minor { stroke-width: 0.6px;}
+:root[data-theme="dark"] .m-major { stroke-width: 1.2px;}
+
+.map-label {
+  font-family: var(--slab); font-weight: 700; font-size: 124px; letter-spacing: 0.12em;
+  fill: var(--ink); paint-order: stroke fill; stroke: var(--land); stroke-width: 5px;
+  vector-effect: non-scaling-stroke; stroke-linejoin: round;
+}
+.map-label.water { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 136px; letter-spacing: 0.05em; fill: var(--on-water); stroke: none; }
+.mapwrap canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.mapwrap .shade { mix-blend-mode: multiply; }
+.grain { position: absolute; inset: 0; }
+.grain::before, .grain::after { content: ""; position: absolute; inset: 0; }
+.grain::before {
+  opacity: var(--grain-a);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.09 0 0 0 0 0.07 12 0 0 0 -8.3'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.grain::after {
+  opacity: var(--grain-b);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='310' height='310'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.95 0 0 0 0 0.91 0 0 0 0 0.81 0 12 0 0 -8.2'/%3E%3C/filter%3E%3Crect width='310' height='310' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.js .mapwrap .live, .js .mapwrap .shade { opacity: 0; transition: opacity 0.6s; }
+.js.map-ready .mapwrap .live, .js.map-ready .mapwrap .shade { opacity: 1; }
+.map-cap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.25rem 3.5rem; align-items: start; }
+.readout div { display: grid; grid-template-columns: 4.2em minmax(0, 1fr); }
+.readout dt { font-family: var(--slab); font-weight: 700; }
+.readout dd:empty::before { content: "\2014"; }
+.readout-when { margin: 0.35rem 0 0; }
+.readout-when:empty { display: none; }
+.js .nojs-note { display: none; }
+@media (max-width: 620px) {
+  .mapwrap { aspect-ratio: 4 / 3; margin-left: -1.25rem; margin-right: -1.25rem; }
+  .map-cap { grid-template-columns: minmax(0, 1fr); }
+  .map-label, .map-label.water { font-size: 215px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .mapwrap .live, .js .mapwrap .shade { transition: none; }
+}
+
 @media print {
   body { background: none; font-size: 11pt; }
+  .theme-row, .sec.place { display: none !important; }
   .ribbon-layer, .hero-art, .still-main, .lane, .chart-play, .hint, a.lb, a.fm { display: none !important; }
   .hero { display: block; min-height: 0; }
   .hero-text { padding: 0; max-width: none; }
@@ -272,7 +443,7 @@ ol.hard li::before { content: counter(n); position: absolute; left: 0; top: 0.2e
   .sec:first-of-type { margin-top: 0; }
   .case figure.chart.live .scroll { overflow: visible; }
   .case figure.chart.live svg.ch { width: 100%; }
-  figure.chart, ol.hard li, .works li, .path-list > li, .case > .body, .contact > .body { break-inside: avoid; }
+  figure.chart, ol.hard li, .works li, .path-tl, .case > .body, .case-detail, .contact > .body { break-inside: avoid; }
   h2 { break-after: avoid; }
   a { text-decoration: none; }
 }
