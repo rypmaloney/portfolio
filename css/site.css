@@ -278,7 +278,7 @@ ol.hard li::before { content: counter(n); position: absolute; left: 0; top: 0.2e
 }
 
 /* ---------- print: no ribbon, no motion, charts in their finished state ---------- */
-.work-img { display: block; width: 100%; height: auto; margin-top: 0.9rem; border: 1px solid var(--rule); }
+.work-img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; margin-bottom: 1rem; border: 1px solid var(--rule); }
 @media print { .work-img { display: none; } }
 
 /* ---------- Path: the Fishtank roles as steps; everything before Fishtank in one line ---------- */
